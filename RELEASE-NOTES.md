@@ -2,6 +2,10 @@
 
 Sonic Frameworks Spell Check brings multi-language spell checking to text you type in SonicDE apps.
 
+## 6.33.0 (2026-12-29)
+
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
+
 ## 6.31.0.1 (2026-11-10)
 
 - Behind the scenes: a developer documentation fix.
